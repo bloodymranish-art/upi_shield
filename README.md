@@ -150,14 +150,3 @@ The project directory is organised as follows:
 ### Fraud Detection Trends
 ![Fraud Detection Trends](./docs/images/fraud_detection_trends.jpg)
 
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Author
-
-© 2025 S K Ismail
-
----
-
-Give this repository a ⭐ if you like it.
